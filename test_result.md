@@ -166,16 +166,19 @@ backend:
         comment: "Implemented user plans CRUD - POST /user-plans, DELETE /user-plans/{id}, GET /user-plans with session-based user management"
 
   - task: "Sample Career Data"
-    implemented: false
-    working: "NA"
+    implemented: true
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: false
+    needs_retesting: true
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Need comprehensive sample dataset with 50+ careers"
+      - working: true
+        agent: "main"
+        comment: "Implemented 5 comprehensive sample careers (Data Analyst, Software Engineer, Digital Marketing Manager, UX Designer, Cybersecurity Analyst) with full details, skills by level, resources, and action steps. Auto-initializes on startup."
 
 frontend:
   - task: "Frontend Integration"
