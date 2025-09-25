@@ -1,13 +1,17 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Career Guidance Dashboard</title>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Career Guidance Dashboard</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <script>(function () { try { var t = localStorage.getItem('cc.theme') || 'light', s = localStorage.getItem('cc.fontSize') || 'md'; if (t === 'dark') document.documentElement.classList.add('dark'); document.documentElement.dataset.fontSize = s; } catch (e) { } })();</script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
         tailwind.config = {
             darkMode: "class",
             theme: {
@@ -39,124 +43,152 @@
             },
         }
     </script>
-<style>
+    <style>
         .material-symbols-outlined {
             font-variation-settings:
-            'FILL' 0,
-            'wght' 400,
-            'GRAD' 0,
-            'opsz' 24
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
         }
     </style>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
 </head>
+
 <body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
-<div class="flex flex-col min-h-screen">
-<header class="bg-content-light dark:bg-content-dark shadow-soft">
-<div class="container mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex items-center justify-between h-16">
-<div class="flex items-center gap-4">
-<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
-</svg>
-<h1 class="text-xl font-bold">CareerPath</h1>
-</div>
-<nav class="hidden md:flex items-center gap-8">
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
-<a class="text-sm font-medium text-primary" href="#">Dashboard</a>
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Settings</a>
-</nav>
-<div class="flex items-center gap-4">
-<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSLj1NRD4rYYojkPAFM24OS0gyJrb8jlCCUVuff1EQYKHpe1qQnJZ3JXKq1HnbBHszXRQidDsnmyCf648YbcORVuExzaOu7MGK_NP93JW7QE6FLf-OiqbMhfJM7sLe8MkHUl0A_sFH-zRI7LPfFvt9RtFCiz4-QAuM1K8Cm_8-pYrOmI3hDPm0mT2bmjcF1jOvofdJU5tdkjkgSdDMxyRjLzIta22yU_s6-U24RFVYRpU9xTLvncjO2x2doeC1WhTxwtzgiheIqmMz");'></div>
-<button class="md:hidden p-2 rounded-md hover:bg-primary/10 transition-colors">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
-</div>
-</div>
-</header>
-<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
-<div class="flex justify-between items-center mb-8">
-<h2 class="text-3xl font-bold">My Saved Career Paths</h2>
-</div>
-<div class="grid gap-8 lg:grid-cols-2 xl:grid-cols-3">
-<div class="bg-content-light dark:bg-content-dark rounded-lg shadow-soft overflow-hidden flex flex-col">
-<div class="p-6 flex-grow">
-<h3 class="text-lg font-bold mb-2">Software Engineer</h3>
-<p class="text-sm text-subtext-light dark:text-subtext-dark mb-4">Develop and maintain software applications, collaborate with teams, and ensure code quality.</p>
-</div>
-<div class="p-6 bg-primary/5 dark:bg-primary/10 flex items-center justify-between">
-<div class="flex gap-2">
-<button class="bg-primary text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity">Edit</button>
-<button class="bg-transparent border border-subtext-light dark:border-subtext-dark text-subtext-light dark:text-subtext-dark px-4 py-2 rounded text-sm font-medium hover:bg-primary/10 hover:text-primary hover:border-primary transition-colors">Remove</button>
-</div>
-<div class="flex items-center gap-4">
-<button class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
-<span class="material-symbols-outlined">thumb_up</span>
-<span class="text-sm font-medium">12</span>
-</button>
-<button class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
-<span class="material-symbols-outlined">thumb_down</span>
-<span class="text-sm font-medium">2</span>
-</button>
-</div>
-</div>
-</div>
-<div class="bg-content-light dark:bg-content-dark rounded-lg shadow-soft overflow-hidden flex flex-col">
-<div class="p-6 flex-grow">
-<h3 class="text-lg font-bold mb-2">Data Scientist</h3>
-<p class="text-sm text-subtext-light dark:text-subtext-dark mb-4">Analyze complex data sets, build predictive models, and provide insights to drive business decisions.</p>
-</div>
-<div class="p-6 bg-primary/5 dark:bg-primary/10 flex items-center justify-between">
-<div class="flex gap-2">
-<button class="bg-primary text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity">Edit</button>
-<button class="bg-transparent border border-subtext-light dark:border-subtext-dark text-subtext-light dark:text-subtext-dark px-4 py-2 rounded text-sm font-medium hover:bg-primary/10 hover:text-primary hover:border-primary transition-colors">Remove</button>
-</div>
-<div class="flex items-center gap-4">
-<button class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
-<span class="material-symbols-outlined">thumb_up</span>
-<span class="text-sm font-medium">8</span>
-</button>
-<button class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
-<span class="material-symbols-outlined">thumb_down</span>
-<span class="text-sm font-medium">1</span>
-</button>
-</div>
-</div>
-</div>
-<div class="bg-content-light dark:bg-content-dark rounded-lg shadow-soft overflow-hidden flex flex-col">
-<div class="p-6 flex-grow">
-<h3 class="text-lg font-bold mb-2">Product Manager</h3>
-<p class="text-sm text-subtext-light dark:text-subtext-dark mb-4">Define product vision, strategy, and roadmap, gather requirements, and work with engineering and design teams.</p>
-</div>
-<div class="p-6 bg-primary/5 dark:bg-primary/10 flex items-center justify-between">
-<div class="flex gap-2">
-<button class="bg-primary text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity">Edit</button>
-<button class="bg-transparent border border-subtext-light dark:border-subtext-dark text-subtext-light dark:text-subtext-dark px-4 py-2 rounded text-sm font-medium hover:bg-primary/10 hover:text-primary hover:border-primary transition-colors">Remove</button>
-</div>
-<div class="flex items-center gap-4">
-<button class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
-<span class="material-symbols-outlined">thumb_up</span>
-<span class="text-sm font-medium">15</span>
-</button>
-<button class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
-<span class="material-symbols-outlined">thumb_down</span>
-<span class="text-sm font-medium">3</span>
-</button>
-</div>
-</div>
-</div>
-<div class="lg:col-span-2 xl:col-span-3 bg-content-light dark:bg-content-dark rounded-lg shadow-soft p-8 text-center flex flex-col items-center justify-center border-2 border-dashed border-subtext-light/50 dark:border-subtext-dark/50">
-<span class="material-symbols-outlined text-6xl text-subtext-light dark:text-subtext-dark mb-4">explore</span>
-<h3 class="text-lg font-bold mb-2">No Saved Career Paths Yet</h3>
-<p class="text-sm text-subtext-light dark:text-subtext-dark mb-6 max-w-sm">Start exploring different career options and save the ones that interest you to track your progress.</p>
-<button class="bg-primary text-white px-6 py-3 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity flex items-center gap-2">
-<span class="material-symbols-outlined">add</span>
+    <div class="flex flex-col min-h-screen">
+        <header class="bg-content-light dark:bg-content-dark shadow-soft">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+                    <div class="flex items-center gap-4">
+                        <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+                        </svg>
+                        <h1 class="text-xl font-bold">CareerPath</h1>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-8">
+                        <a class="text-sm font-medium hover:text-primary transition-colors"
+                            href="../career_search_home/index.html">Home</a>
+                        <a class="text-sm font-medium text-primary"
+                            href="../user_dashboard/user_dashboard_code.html">Dashboard</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors"
+                            href="../settings/index.html">Settings</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-cover bg-center"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSLj1NRD4rYYojkPAFM24OS0gyJrb8jlCCUVuff1EQYKHpe1qQnJZ3JXKq1HnbBHszXRQidDsnmyCf648YbcORVuExzaOu7MGK_NP93JW7QE6FLf-OiqbMhfJM7sLe8MkHUl0A_sFH-zRI7LPfFvt9RtFCiz4-QAuM1K8Cm_8-pYrOmI3hDPm0mT2bmjcF1jOvofdJU5tdkjkgSdDMxyRjLzIta22yU_s6-U24RFVYRpU9xTLvncjO2x2doeC1WhTxwtzgiheIqmMz");'>
+                        </div>
+                        <button class="md:hidden p-2 rounded-md hover:bg-primary/10 transition-colors">
+                            <span class="material-symbols-outlined">menu</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-3xl font-bold">My Saved Career Paths</h2>
+            </div>
+            <div class="grid gap-8 lg:grid-cols-2 xl:grid-cols-3">
+                <div class="bg-content-light dark:bg-content-dark rounded-lg shadow-soft overflow-hidden flex flex-col">
+                    <div class="p-6 flex-grow">
+                        <h3 class="text-lg font-bold mb-2">Software Engineer</h3>
+                        <p class="text-sm text-subtext-light dark:text-subtext-dark mb-4">Develop and maintain software
+                            applications, collaborate with teams, and ensure code quality.</p>
+                    </div>
+                    <div class="p-6 bg-primary/5 dark:bg-primary/10 flex items-center justify-between">
+                        <div class="flex gap-2">
+                            <button
+                                class="bg-primary text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity">Edit</button>
+                            <button
+                                class="bg-transparent border border-subtext-light dark:border-subtext-dark text-subtext-light dark:text-subtext-dark px-4 py-2 rounded text-sm font-medium hover:bg-primary/10 hover:text-primary hover:border-primary transition-colors">Remove</button>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button
+                                class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span class="text-sm font-medium">12</span>
+                            </button>
+                            <button
+                                class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">thumb_down</span>
+                                <span class="text-sm font-medium">2</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-content-light dark:bg-content-dark rounded-lg shadow-soft overflow-hidden flex flex-col">
+                    <div class="p-6 flex-grow">
+                        <h3 class="text-lg font-bold mb-2">Data Scientist</h3>
+                        <p class="text-sm text-subtext-light dark:text-subtext-dark mb-4">Analyze complex data sets,
+                            build predictive models, and provide insights to drive business decisions.</p>
+                    </div>
+                    <div class="p-6 bg-primary/5 dark:bg-primary/10 flex items-center justify-between">
+                        <div class="flex gap-2">
+                            <button
+                                class="bg-primary text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity">Edit</button>
+                            <button
+                                class="bg-transparent border border-subtext-light dark:border-subtext-dark text-subtext-light dark:text-subtext-dark px-4 py-2 rounded text-sm font-medium hover:bg-primary/10 hover:text-primary hover:border-primary transition-colors">Remove</button>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button
+                                class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span class="text-sm font-medium">8</span>
+                            </button>
+                            <button
+                                class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">thumb_down</span>
+                                <span class="text-sm font-medium">1</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-content-light dark:bg-content-dark rounded-lg shadow-soft overflow-hidden flex flex-col">
+                    <div class="p-6 flex-grow">
+                        <h3 class="text-lg font-bold mb-2">Product Manager</h3>
+                        <p class="text-sm text-subtext-light dark:text-subtext-dark mb-4">Define product vision,
+                            strategy, and roadmap, gather requirements, and work with engineering and design teams.</p>
+                    </div>
+                    <div class="p-6 bg-primary/5 dark:bg-primary/10 flex items-center justify-between">
+                        <div class="flex gap-2">
+                            <button
+                                class="bg-primary text-white px-4 py-2 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity">Edit</button>
+                            <button
+                                class="bg-transparent border border-subtext-light dark:border-subtext-dark text-subtext-light dark:text-subtext-dark px-4 py-2 rounded text-sm font-medium hover:bg-primary/10 hover:text-primary hover:border-primary transition-colors">Remove</button>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button
+                                class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span class="text-sm font-medium">15</span>
+                            </button>
+                            <button
+                                class="flex items-center gap-1 text-subtext-light dark:text-subtext-dark hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">thumb_down</span>
+                                <span class="text-sm font-medium">3</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="lg:col-span-2 xl:col-span-3 bg-content-light dark:bg-content-dark rounded-lg shadow-soft p-8 text-center flex flex-col items-center justify-center border-2 border-dashed border-subtext-light/50 dark:border-subtext-dark/50">
+                    <span
+                        class="material-symbols-outlined text-6xl text-subtext-light dark:text-subtext-dark mb-4">explore</span>
+                    <h3 class="text-lg font-bold mb-2">No Saved Career Paths Yet</h3>
+                    <p class="text-sm text-subtext-light dark:text-subtext-dark mb-6 max-w-sm">Start exploring different
+                        career options and save the ones that interest you to track your progress.</p>
+                    <button
+                        class="bg-primary text-white px-6 py-3 rounded text-sm font-medium hover:bg-opacity-90 transition-opacity flex items-center gap-2">
+                        <span class="material-symbols-outlined">add</span>
                         Explore Careers
                     </button>
-</div>
-</div>
-</main>
-</div>
+                </div>
+            </div>
+        </main>
+    </div>
 
-</body></html>
+</body>
+
+</html>

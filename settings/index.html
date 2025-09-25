@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Settings - Career Compass</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>
+        (function () {
+            try {
+                var theme = localStorage.getItem('cc.theme') || 'light';
+                var fontSize = localStorage.getItem('cc.fontSize') || 'md';
+                if (theme === 'dark') document.documentElement.classList.add('dark');
+                document.documentElement.dataset.fontSize = fontSize;
+            } catch (e) { }
+        })();
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1578f9",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1823",
+                        "foreground-light": "#111418",
+                        "foreground-dark": "#f5f7f8",
+                        "subtle-light": "#5f728c",
+                        "subtle-dark": "#a1aab7"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        :root[data-font-size="sm"] {
+            font-size: 14px;
+        }
+
+        :root[data-font-size="md"] {
+            font-size: 16px;
+        }
+
+        :root[data-font-size="lg"] {
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+    <div class="flex flex-col min-h-screen">
+        <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-10">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+                    <div class="flex items-center space-x-8">
+                        <div class="flex items-center gap-2">
+                            <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                                    fill="currentColor"></path>
+                            </svg>
+                            <h1 class="text-xl font-bold">Career Compass</h1>
+                        </div>
+                        <nav class="hidden md:flex items-center space-x-6">
+                            <a class="text-sm font-medium hover:text-primary transition-colors"
+                                href="../career_search_home/index.html">Home</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors"
+                                href="../user_dashboard/user_dashboard_code.html">Dashboard</a>
+                            <a class="text-sm font-medium text-primary" href="./index.html">Settings</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <h2 class="text-3xl font-bold mb-8">Settings</h2>
+                <div class="grid gap-8 md:grid-cols-2">
+                    <section class="bg-white dark:bg-background-dark/50 rounded-xl shadow-soft p-6">
+                        <h3 class="text-lg font-semibold mb-4">Appearance</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Theme</label>
+                                <div class="flex items-center gap-4">
+                                    <button id="themeLight"
+                                        class="px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-primary/10">Light</button>
+                                    <button id="themeDark"
+                                        class="px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-primary/10">Dark</button>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Font Size</label>
+                                <div class="flex items-center gap-4">
+                                    <button data-size="sm"
+                                        class="font-size px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-primary/10">Small</button>
+                                    <button data-size="md"
+                                        class="font-size px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-primary/10">Medium</button>
+                                    <button data-size="lg"
+                                        class="font-size px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-primary/10">Large</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="bg-white dark:bg-background-dark/50 rounded-xl shadow-soft p-6">
+                        <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                        <div class="text-sm">
+                            <p><span class="font-medium">Name:</span> meenal shah</p>
+                            <p class="mt-2"><span class="font-medium">Email:</span> <a
+                                    href="mailto:meenals0801@gmail.com"
+                                    class="text-primary hover:underline">meenals0801@gmail.com</a></p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+            (function () {
+                var root = document.documentElement;
+                var themeLight = document.getElementById('themeLight');
+                var themeDark = document.getElementById('themeDark');
+                var sizeButtons = Array.prototype.slice.call(document.querySelectorAll('.font-size'));
+
+                function setTheme(mode) {
+                    if (mode === 'dark') {
+                        root.classList.add('dark');
+                    } else {
+                        root.classList.remove('dark');
+                    }
+                    localStorage.setItem('cc.theme', mode);
+                }
+
+                function setFontSize(size) {
+                    root.dataset.fontSize = size;
+                    localStorage.setItem('cc.fontSize', size);
+                }
+
+                themeLight.addEventListener('click', function () { setTheme('light'); });
+                themeDark.addEventListener('click', function () { setTheme('dark'); });
+                sizeButtons.forEach(function (btn) {
+                    btn.addEventListener('click', function () { setFontSize(btn.getAttribute('data-size')); });
+                });
+
+                var savedTheme = localStorage.getItem('cc.theme') || 'light';
+                var savedSize = localStorage.getItem('cc.fontSize') || 'md';
+                setTheme(savedTheme);
+                setFontSize(savedSize);
+            })();
+    </script>
+</body>
+
+</html>
