@@ -136,16 +136,19 @@ backend:
         comment: "Implemented advanced search with regex matching across titles, descriptions, skills, and keywords"
 
   - task: "Career Details API"
-    implemented: false
-    working: "NA"
+    implemented: true
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high" 
-    needs_retesting: false
+    needs_retesting: true
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Need GET /api/careers/{career_id} endpoint"
+      - working: true
+        agent: "main"
+        comment: "Implemented career details endpoint with full career information including skills by level, resources, and action steps"
 
   - task: "User Dashboard API"
     implemented: false
