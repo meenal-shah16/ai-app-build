@@ -121,16 +121,19 @@ backend:
         comment: "Implemented comprehensive data models - Career, UserPlan, Skill, LearningResource, ActionStep, Feedback models with UUID support"
 
   - task: "Search API Endpoint"
-    implemented: false
-    working: "NA" 
+    implemented: true
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: false
+    needs_retesting: true
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Need GET /api/search endpoint with keyword matching"
+      - working: true
+        agent: "main"
+        comment: "Implemented advanced search with regex matching across titles, descriptions, skills, and keywords"
 
   - task: "Career Details API"
     implemented: false
